@@ -1,8 +1,8 @@
 # Hearth Blueprints
 
-Product architecture designs from the Hearth ecosystem vision. Some were absorbed into [Home](https://github.com/rizzydam/home) as sense engines, some remain as standalone product ideas, and some are historical artifacts from the SpendSense era.
+Product architecture designs from the Hearth ecosystem vision. Some were absorbed into Home as sense engines, some remain as standalone product ideas, and some are historical artifacts from the SpendSense era.
 
-Intelligence patterns have been extracted to [hearth-intelligence](https://github.com/rizzydam/hearth-intelligence). What remains here are the product-level designs — what each app would do, not the reusable algorithms.
+Intelligence patterns have been extracted to hearth-intelligence. What remains here are the product-level designs — what each app would do, not the reusable algorithms.
 
 ## Products (Standalone Ideas)
 

@@ -65,7 +65,7 @@ Communities are where real value happens—not in isolation, but in connection. 
     "inactive_members": 1,
     "engagement_patterns": [
       {
-        "member": "Jordan",
+        "member": "Alice",
         "participation_rate": 0.92,
         "contribution_type": "decision_maker",
         "avg_response_time": "2.3 hours"
@@ -82,7 +82,7 @@ Communities are where real value happens—not in isolation, but in connection. 
     "voice_distribution": {
       "equal": false,
       "dominance_ratio": 0.68,
-      "concern": "Jordan's voice is 3x louder than average"
+      "concern": "Alice's voice is 3x louder than average"
     },
     "recommendations": [
       "Actively solicit quiet members' input before decisions",
@@ -92,8 +92,8 @@ Communities are where real value happens—not in isolation, but in connection. 
   "network_visualization": {
     "clusters": 2,
     "isolated_members": 1,
-    "cluster_1": ["Jordan", "Casey", "Morgan", "Alex"],
-    "cluster_2": ["Taylor", "Riley"],
+    "cluster_1": ["Alice", "Bob", "Carol", "Alex"],
+    "cluster_2": ["Taylor", "Dave"],
     "isolated": ["Jamie"]
   }
 }
@@ -133,7 +133,7 @@ Communities are where real value happens—not in isolation, but in connection. 
     "allocation_method": "proportional_income"
   },
   "current_balances": {
-    "Jordan": {
+    "Alice": {
       "income": 95000,
       "income_share": 0.42,
       "fair_contribution": 1785,
@@ -141,7 +141,7 @@ Communities are where real value happens—not in isolation, but in connection. 
       "balance": -35,
       "status": "almost_even"
     },
-    "Casey": {
+    "Bob": {
       "income": 72000,
       "income_share": 0.32,
       "fair_contribution": 1360,
@@ -149,7 +149,7 @@ Communities are where real value happens—not in isolation, but in connection. 
       "balance": 40,
       "status": "owed_slightly"
     },
-    "Morgan": {
+    "Carol": {
       "income": 48000,
       "income_share": 0.21,
       "fair_contribution": 890,
@@ -160,8 +160,8 @@ Communities are where real value happens—not in isolation, but in connection. 
   },
   "payment_flows": [
     {
-      "from": "Casey",
-      "to": "Jordan",
+      "from": "Bob",
+      "to": "Alice",
       "amount": 40,
       "description": "March rebalancing - utilities share"
     }
@@ -180,8 +180,8 @@ Communities are where real value happens—not in isolation, but in connection. 
           "date": "2025-03-18",
           "item": "Groceries",
           "cost": 45,
-          "purchased_by": "Jordan",
-          "benefited": ["Jordan", "Casey"],
+          "purchased_by": "Alice",
+          "benefited": ["Alice", "Bob"],
           "fair_split": 22.50
         }
       ]
@@ -190,7 +190,7 @@ Communities are where real value happens—not in isolation, but in connection. 
   "fairness_concerns": [
     {
       "type": "contribution_variance",
-      "description": "Jordan paid 98% of entertainment, but benefits were shared",
+      "description": "Alice paid 98% of entertainment, but benefits were shared",
       "recommendation": "Discuss whether entertainment should be split"
     }
   ]
@@ -345,13 +345,13 @@ Communities are where real value happens—not in isolation, but in connection. 
         "engagement_trajectory": "strong_upward",
         "current_engagement": 0.8,
         "engagement_trend": "accelerating",
-        "assigned_mentor": "Jordan",
+        "assigned_mentor": "Alice",
         "integration_score": 82,
         "next_milestone": "independent_mentoring",
         "estimated_milestone_date": "2025-06-01"
       },
       {
-        "member_id": "casey_2025",
+        "member_id": "bob_2025",
         "tenure_months": 18,
         "lifecycle_stage": "established_member",
         "engagement_trajectory": "stable",
@@ -363,7 +363,7 @@ Communities are where real value happens—not in isolation, but in connection. 
         "satisfaction": 7.9
       },
       {
-        "member_id": "morgan_2025",
+        "member_id": "carol_2025",
         "tenure_months": 42,
         "lifecycle_stage": "veteran_member",
         "engagement_trajectory": "declining",
@@ -375,7 +375,7 @@ Communities are where real value happens—not in isolation, but in connection. 
         "support_needed": "Flexible participation path for mentors with limited time"
       },
       {
-        "member_id": "riley_2025",
+        "member_id": "dave_2025",
         "tenure_months": 8,
         "lifecycle_stage": "established_member",
         "engagement_trajectory": "declining",
@@ -466,7 +466,7 @@ Communities are where real value happens—not in isolation, but in connection. 
     "exchange_rate": "$25/hour equivalent",
     "individual_balances": [
       {
-        "member": "Jordan",
+        "member": "Alice",
         "hours_contributed": 28,
         "hours_received": 12,
         "balance_in_hours": 16,
@@ -557,7 +557,7 @@ Communities are where real value happens—not in isolation, but in connection. 
       "name": "Alex",
       "strength_area": "Environmental initiatives",
       "development_needed": "Meeting facilitation skills",
-      "mentorship_plan": "6-month shadowing with current leader Casey"
+      "mentorship_plan": "6-month shadowing with current leader Bob"
     }
   },
   "capability_expansion_needs": [
@@ -768,7 +768,7 @@ External Integrations:
 ### Example 1: Starting a Community
 
 ```
-SCENARIO: Jordan wants to start a neighborhood skill-sharing community
+SCENARIO: Alice wants to start a neighborhood skill-sharing community
 
 COACHING:
 
@@ -781,7 +781,7 @@ Options:
 - Environmental (shared resource stewardship)
 - All of the above
 
-Jordan selects: Skill sharing + social connection
+Alice selects: Skill sharing + social connection
 
 Step 2 - Determine Initial Size & Structure
 CommunityForge recommends: "Start small (8-20 people) for early trust building"
@@ -846,10 +846,10 @@ SCENARIO: Four roommates need to split household expenses fairly
 COACHING:
 
 Current Situation:
-- Jordan: $120K salary
-- Casey: $85K salary
-- Morgan: $65K salary
-- Riley: $50K salary
+- Alice: $120K salary
+- Bob: $85K salary
+- Carol: $65K salary
+- Dave: $50K salary
 
 Monthly shared expenses:
 - Rent: $2,000 (housing benefit equal to everyone)
@@ -862,60 +862,60 @@ Fair Allocation Plan (Income-proportional for housing, consumption-based for goo
 Rent ($2,000):
 Method: Proportional to income (everyone needs housing equally, but can afford different amounts)
 Total income: $320,000
-- Jordan: 37.5% × $2,000 = $750
-- Casey: 26.6% × $2,000 = $532
-- Morgan: 20.3% × $2,000 = $406
-- Riley: 15.6% × $2,000 = $312
+- Alice: 37.5% × $2,000 = $750
+- Bob: 26.6% × $2,000 = $532
+- Carol: 20.3% × $2,000 = $406
+- Dave: 15.6% × $2,000 = $312
 
 Utilities ($300):
 Method: Consumption tracking (smart meter shows who uses most)
-Last month usage: Jordan 35%, Casey 30%, Morgan 20%, Riley 15%
-- Jordan: 35% × $300 = $105
-- Casey: 30% × $300 = $90
-- Morgan: 20% × $300 = $60
-- Riley: 15% × $300 = $45
+Last month usage: Alice 35%, Bob 30%, Carol 20%, Dave 15%
+- Alice: 35% × $300 = $105
+- Bob: 30% × $300 = $90
+- Carol: 20% × $300 = $60
+- Dave: 15% × $300 = $45
 
 Groceries ($400):
 Method: Consumption tracking (track who eats what)
-Actual consumption from shared groceries: Jordan 40%, Casey 35%, Morgan 15%, Riley 10%
-- Jordan: 40% × $400 = $160
-- Casey: 35% × $400 = $140
-- Morgan: 15% × $400 = $60
-- Riley: 10% × $400 = $40
+Actual consumption from shared groceries: Alice 40%, Bob 35%, Carol 15%, Dave 10%
+- Alice: 40% × $400 = $160
+- Bob: 35% × $400 = $140
+- Carol: 15% × $400 = $60
+- Dave: 10% × $400 = $40
 
 Supplies ($150):
 Method: Equal benefit (toilet paper, cleaning supplies benefit everyone)
-- Jordan: 25% × $150 = $37.50
-- Casey: 25% × $150 = $37.50
-- Morgan: 25% × $150 = $37.50
-- Riley: 25% × $150 = $37.50
+- Alice: 25% × $150 = $37.50
+- Bob: 25% × $150 = $37.50
+- Carol: 25% × $150 = $37.50
+- Dave: 25% × $150 = $37.50
 
 Total Fair Split (March 2025):
-- Jordan should pay: $750 + $105 + $160 + $37.50 = $1,052.50
-- Casey should pay: $532 + $90 + $140 + $37.50 = $799.50
-- Morgan should pay: $406 + $60 + $60 + $37.50 = $563.50
-- Riley should pay: $312 + $45 + $40 + $37.50 = $434.50
+- Alice should pay: $750 + $105 + $160 + $37.50 = $1,052.50
+- Bob should pay: $532 + $90 + $140 + $37.50 = $799.50
+- Carol should pay: $406 + $60 + $60 + $37.50 = $563.50
+- Dave should pay: $312 + $45 + $40 + $37.50 = $434.50
 
 Actual Payments (Credit card on file):
-- Jordan paid: $1,000 (usually covers rent + utilities)
-- Casey paid: $800
-- Morgan paid: $600
-- Riley paid: $650
+- Alice paid: $1,000 (usually covers rent + utilities)
+- Bob paid: $800
+- Carol paid: $600
+- Dave paid: $650
 
 Rebalancing (who owes whom):
-- Jordan owes: -$52.50 (Casey or Morgan can cover)
-- Casey owes: +$0.50 (essentially even)
-- Morgan owes: +$36.50 (needs reimbursement)
-- Riley owes: +$215.50 (paid too much, gets refund)
+- Alice owes: -$52.50 (Bob or Carol can cover)
+- Bob owes: +$0.50 (essentially even)
+- Carol owes: +$36.50 (needs reimbursement)
+- Dave owes: +$215.50 (paid too much, gets refund)
 
 CommunityForge calculates optimal payment flows:
-1. Riley → Jordan: $215.50 (pays back overpayment)
-   New split: Jordan $1,052.50, Casey $799.50, Morgan $563.50, Riley $434.50
-2. Morgan gets $36.50 from Jordan's overpayment
+1. Dave → Alice: $215.50 (pays back overpayment)
+   New split: Alice $1,052.50, Bob $799.50, Carol $563.50, Dave $434.50
+2. Carol gets $36.50 from Alice's overpayment
    Final: All settled
 
 Implementation in CommunityForge:
-- Mark Riley's large payment as intended for future months
+- Mark Dave's large payment as intended for future months
 - Schedule automatic rebalancing monthly
 - Set monthly reminder: "Review shared expenses and rebalance"
 
@@ -1097,10 +1097,10 @@ Solution: Create distributed leadership model
 - Volunteers: 15-20 people doing specific tasks
 
 Example new structure:
-- Communications Lead (Casey)
-- Events Lead (Morgan)
-- Finance Lead (Jordan)
-- Facilities Lead (Riley)
+- Communications Lead (Bob)
+- Events Lead (Carol)
+- Finance Lead (Alice)
+- Facilities Lead (Dave)
 - Member Engagement Lead (Alex)
 
 Each lead has 2-3 volunteers supporting them

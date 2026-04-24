@@ -40,7 +40,7 @@ Creates consistent characters with traits, relationships, and voice.
 **Coaching:** "Your two main characters speak very similarly. Try giving one shorter sentences and the other more questions."
 
 ### 3. Children's Story Generator
-Jordan's killer feature: instant bedtime stories from random inputs.
+The killer feature: instant bedtime stories from random inputs.
 
 **Input:** Child picks: animal + place + lesson (e.g., "penguin + volcano + sharing")
 **Output:** Complete 5-minute story with:

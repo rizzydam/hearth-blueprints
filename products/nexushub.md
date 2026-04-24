@@ -4,13 +4,13 @@
 
 ---
 name: nexushub-dev
-description: "NexusHub — Personal Optimization Hub. The compound intelligence meta-app aggregating insights from ALL apps. Jordan's original \"Personal Optimization App\" realized. Complete life dashboard (finances, health, family, career, stress, learning, home). 6 intelligence engines including life score, cross-domain insights, priority recommendation, compound progress tracking, life reviews, goal orchestration. MANDATORY TRIGGERS: Building dashboard features, creating meta-intelligence, life reviews, cross-app analysis, multi-domain goals, 'how should I show everything', compound intelligence, personal optimization, 'connecting all apps', or creating unified user views."
+description: "NexusHub — Personal Optimization Hub. The compound intelligence meta-app aggregating insights from ALL apps. The original \"Personal Optimization App\" realized. Complete life dashboard (finances, health, family, career, stress, learning, home). 6 intelligence engines including life score, cross-domain insights, priority recommendation, compound progress tracking, life reviews, goal orchestration. MANDATORY TRIGGERS: Building dashboard features, creating meta-intelligence, life reviews, cross-app analysis, multi-domain goals, 'how should I show everything', compound intelligence, personal optimization, 'connecting all apps', or creating unified user views."
 ---
 
 ## NexusHub: Personal Optimization Hub
 
 ### Core Purpose
-NexusHub is Jordan's original "Personal Optimization App" vision, fully realized. It's not another standalone app—it's the compound intelligence dashboard that aggregates insights from EVERY other app in the ecosystem. One screen to see your complete life picture: finances (SpendSense), health (HealthGuard), family (FamilyHub), career (CareerPath), stress (StressMap), learning (SkillForge), home (HomeBase). NexusHub detects cross-domain patterns humans miss, recommends priorities, tracks how improvements in one domain cascade into others, provides weekly/monthly life narratives, and orchestrates goals across multiple apps.
+NexusHub is The original "Personal Optimization App" vision, fully realized. It's not another standalone app—it's the compound intelligence dashboard that aggregates insights from EVERY other app in the ecosystem. One screen to see your complete life picture: finances (SpendSense), health (HealthGuard), family (FamilyHub), career (CareerPath), stress (StressMap), learning (SkillForge), home (HomeBase). NexusHub detects cross-domain patterns humans miss, recommends priorities, tracks how improvements in one domain cascade into others, provides weekly/monthly life narratives, and orchestrates goals across multiple apps.
 
 ### Value Proposition
 - **Complete Life Picture**: Stop switching between 12 apps—see everything in one view

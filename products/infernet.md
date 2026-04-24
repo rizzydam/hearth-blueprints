@@ -10,7 +10,7 @@ description: "InferNet — AI Inference Network. Distributed AI inference across
 ## InferNet: AI Inference Network
 
 ### Core Purpose
-InferNet is Jordan's original "AI Inference Network" idea realized—a distributed inference coordinator for home infrastructure. Instead of always calling cloud APIs (OpenAI, Anthropic), route inference requests to the optimal compute node: local GPU when fast response is available, cloud API when local is overloaded, edge compute when latency matters. Manage which models run where, track real-time costs (local electricity/depreciation vs cloud per-token pricing), auto-scale based on usage patterns, and learn which tasks benefit from local vs cloud inference.
+InferNet is The original "AI Inference Network" idea realized—a distributed inference coordinator for home infrastructure. Instead of always calling cloud APIs (OpenAI, Anthropic), route inference requests to the optimal compute node: local GPU when fast response is available, cloud API when local is overloaded, edge compute when latency matters. Manage which models run where, track real-time costs (local electricity/depreciation vs cloud per-token pricing), auto-scale based on usage patterns, and learn which tasks benefit from local vs cloud inference.
 
 ### Value Proposition
 - **Cost Optimization**: Local inference is free after hardware investment; cloud is per-token. Know when local is cheaper.

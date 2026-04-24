@@ -82,7 +82,7 @@ spendsense/
 - **Styling**: Tailwind CSS. The design system uses indigo (#6366f1) as the primary accent, off-white (#faf9f7) backgrounds, and a warm gradient sidebar.
 - **Loading states**: Use Skeleton components from `shared/Skeleton.tsx` during data fetching. Never show a blank screen.
 
-### Design Principles (From Jordan's Ideology)
+### Design Principles
 
 - **Replicable architecture**: Every pattern should work in multiple contexts. A component, hook, or utility should be designed so it could be extracted into a different project.
 - **Modular features**: Build features as self-contained modules. Partner finance is a module. Plaid is a module. Each can be enabled/disabled independently.

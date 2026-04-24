@@ -207,7 +207,7 @@ Privacy is a fundamental right, not a trade-off. Guardian operates on the princi
   "password_health_score": 64,
   "risk_flags": [
     {
-      "account": "amazon.com",
+      "account": "shopping.example.com",
       "issue": "compromised",
       "risk": "critical",
       "last_breach": "2024-06-15",
@@ -229,7 +229,7 @@ Privacy is a fundamental right, not a trade-off. Guardian operates on the princi
   ],
   "mfa_coverage": 45,
   "mfa_recommendations": {
-    "add_to": ["amazon.com", "bankofamerica.com", "gmail.com"],
+    "add_to": ["shopping.example.com", "mybank.example.com", "mail.example.com"],
     "upgrade_to": ["totp", "security_key"]
   }
 }
@@ -318,7 +318,7 @@ Privacy is a fundamental right, not a trade-off. Guardian operates on the princi
 {
   "security_posture_score": 72,
   "implementation_summary": {
-    "quick_wins": ["Enable MFA on Gmail", "Update phone number"],
+    "quick_wins": ["Enable MFA on Email", "Update phone number"],
     "estimated_hours": 3,
     "critical_actions": 2,
     "recommended_actions": 8
@@ -326,7 +326,7 @@ Privacy is a fundamental right, not a trade-off. Guardian operates on the princi
   "action_priorities": [
     {
       "priority": 1,
-      "action": "Enable MFA on Gmail",
+      "action": "Enable MFA on Email",
       "importance": "critical",
       "risk_if_skipped": "Account takeover could compromise all services",
       "implementation_time": "5 minutes",
@@ -638,11 +638,11 @@ Critical Issues (4):
    Age: 180 days | MFA: Enabled | Reused: GitLab, Bitbucket
    Action: Make unique (10 min per account)
 
-3. 🟡 Bank of America password weak (12 characters, common pattern)
+3. 🟡 Primary bank password weak (12 characters, common pattern)
    Age: 120 days | MFA: Enabled | Recovery: Email only
    Action: Strengthen (5 min) + Add phone recovery (2 min)
 
-4. 🟡 Gmail password 347 days old
+4. 🟡 Email password 347 days old
    Age: 347 days | MFA: Enabled | Recovery: Phone, Email
    Action: Refresh (5 min)
 
